@@ -1,0 +1,103 @@
+# ========== 项目文件 ==========
+
+# ========== 编译输出 ==========
+[Dd]ebug/
+[Rr]elease/
+x64/
+bin/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.lib
+*.exp
+*.exe
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.out
+*.app
+*.apk
+*.elf
+*.hex
+
+# VS specific
+*.suo
+*.user
+*.vcxproj.user
+*.cache
+*.ncb
+*.aps
+*.opensdf
+*.sdf
+
+# Optional: filters 文件
+# *.filters
+
+# ========== 日志 & 数据缓存 ==========
+log/
+*.log
+*.d
+*.dbg
+core.*
+vgcore.*
+*.gcov
+*.gcda
+*.gcno
+
+# ========== 数据库 ==========
+DB/
+
+# ========== Qt Creator/Qt 生成文件 ==========
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmake.stash
+*.qmake.cache
+.qtc_clangd
+*.autosave
+
+# ========== Qt Creator build folders ==========
+build-*/
+*_build/
+build/
+
+# ========== Make / CMake 构建中间文件 ==========
+Makefile
+Makefile*
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+*.cmake
+
+# ========== Qt UI / MOC / RCC 生成文件 ==========
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# ========== 临时文件 ==========
+*~
+*.swp
+*.bak
+*.tmp
+.DS_Store
+
+# ========== IDE 配置 ==========
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+
+# ========== QT Designer 临时生成 ==========
+*.qmlproject.user
+*.qmlc
+*.jsc
+

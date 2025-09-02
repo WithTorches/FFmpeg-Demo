@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33920.266
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "QtFFmpegPlayer", "QtFFmpegPlayer.vcxproj", "{547A25AC-9D2D-4D24-9BE3-1241927D8C2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{547A25AC-9D2D-4D24-9BE3-1241927D8C2D}.Debug|x64.ActiveCfg = Debug|x64
+		{547A25AC-9D2D-4D24-9BE3-1241927D8C2D}.Debug|x64.Build.0 = Debug|x64
+		{547A25AC-9D2D-4D24-9BE3-1241927D8C2D}.Release|x64.ActiveCfg = Release|x64
+		{547A25AC-9D2D-4D24-9BE3-1241927D8C2D}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7915C798-7235-45F8-8E3C-1ED4E252D422}
+	EndGlobalSection
+EndGlobal
